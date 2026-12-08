@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    padding: 24px;
+    color: #222222;
+    background-color: #f2f4f7;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+header,
+.container,
+section,
+footer {
+    box-sizing: border-box;
+    max-width: 920px;
+    margin: 22px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+header,
+footer {
+    color: #ffffff;
+    background-color: #292929;
+}
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 20px;
+}
+nav li {
+    margin: 0;
+}
+h1,
+h2 {
+    line-height: 1.25;
+}
+form {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px 16px;
+    max-width: 620px;
+    margin-top: 24px;
+}
+form label {
+    font-weight: 600;
+}
+form input[type="text"],
+form input[type="email"] {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 9px 10px;
+    border-radius: 5px;
+    font: inherit;
+}
+form input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+}
+
+/* 1. Перший елемент списку — жирним. */
+li:first-child {
+    font-weight: bold;
+}
+
+/* 2. Посилання, які є останніми дочірніми елементами, — червоні. */
+a:last-child {
+    color: red;
+}
+
+/* 3. Вимкнені поля введення мають сірий фон. */
+input:disabled {
+    background-color: #d3d3d3;
+}
+
+/* 4. Абзаци — прямі дочірні елементи div — напівжирні. */
+div > p {
+    font-weight: 600;
+}
+
+/* 5. Посилання на HTTPS-адреси — зелені. */
+a[href^="https"] {
+    color: green;
+}
+
+/* 6. Текстові поля мають суцільну синю рамку товщиною 1 піксель. */
+input[type="text"] {
+    border: 1px solid blue;
+}
+
+/* 7. Перші й останні елементи списків мають розмір 24 пікселі. */
+li:first-child,
+li:last-child {
+    font-size: 24px;
+}
+
+/* 8. Абзаци всередині div мають розмір 16 пікселів. */
+div p {
+    font-size: 16px;
+}
+
+/* 9. Позначені поля мають світло-блакитний колір. */
+input:checked {
+    background-color: lightblue;
+    accent-color: lightblue;
+}
+
+/* 10. Посилання, що є прямими дочірніми елементами li, підкреслені. */
+li > a {
+    text-decoration: underline;
+}
+
+/* 11. Парні елементи списків мають жирний шрифт. */
+li:nth-child(even) {
+    font-weight: bold;
+}
+
+/* 12. Увімкнені текстові поля мають сірий фон. */
+input[type="text"]:not(:disabled) {
+    background-color: #e0e0e0;
+}
+
+/* 13. Перші дочірні абзаци мають розмір 24 пікселі. */
+p:first-child {
+    font-size: 24px;
+}
+
+/* 14. Елемент списку після .special підкреслений. */
+li.special + li {
+    text-decoration: underline;
+}
+
+/* 15. Перша літера кожного абзацу має розмір 36 пікселів. */
+p::first-letter {
+    font-size: 36px;
+}
+
+/* 16. Після кожного посилання показується стрілка. */
+a::after {
+    content: " ↗";
+    color: #6b7280;
+    font-size: 0.8em;
+}
+p::first-letter {
+    float: left;
+    margin-right: 4px;
+    color: #2563eb;
+    line-height: 0.9;
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 12px;
+    }
+    header,
+    .container,
+    section,
+    footer {
+        padding: 18px;
+    }
+    form {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+    form label {
+        margin-top: 8px;
+    }
+}
