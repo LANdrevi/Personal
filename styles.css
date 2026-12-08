@@ -50,3 +50,63 @@ hr {
     border: 0;
     border-top: 1px solid #555555;
 }
+.registration-form {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    box-sizing: border-box;
+    margin: 30px auto;
+    padding: 24px;
+    color: #eeeeee;
+    background-color: #292929;
+    text-align: left;
+    border: 1px solid #555555;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.registration-form h2 {
+    margin: 0 0 20px;
+    text-align: center;
+}
+.form-field {
+    margin-bottom: 14px;
+}
+.form-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #eeeeee;
+}
+.registration-form input[type="text"],
+.registration-form input[type="email"],
+.registration-form input[type="password"],
+.registration-form input[type="date"],
+.registration-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    color: #eeeeee;
+    background-color: #1e1e1e;
+    border: 1px solid #777777;
+    border-radius: 6px;
+    font: inherit;
+}
+.registration-form input:focus,
+.registration-form select:focus {
+    outline: none;
+    border-color: #66b3ff;
+    box-shadow: 0 0 0 2px rgba(102, 179, 255, 0.25);
+}
+.registration-form input[type="submit"] {
+    width: 100%;
+    padding: 11px;
+    color: #ffffff;
+    background-color: #3b8ea5;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.registration-form input[type="submit"]:hover {
+    background-color: #4aa4bd;
+}
