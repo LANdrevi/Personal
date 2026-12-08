@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична й лабораторна робота 3 — Макет YouTube</title>
+    <link rel="stylesheet" href="lab3.css">
+</head>
+<body>
+    <div class="page-layout">
+        <aside class="sidebar">
+            <a class="brand" href="#">
+                <span class="menu-icon">☰</span>
+                <span class="youtube-mark" aria-hidden="true"></span>
+                <strong>YouTube</strong><sup>UA</sup>
+            </a>
+
+            <nav class="side-nav" aria-label="Основна навігація">
+                <a class="active" href="#"><span class="nav-icon">⌂</span><span>Головна</span></a>
+                <a href="#"><span class="nav-icon">▷</span><span>YouTube Shorts</span></a>
+                <a href="#"><span class="nav-icon">▤</span><span>Підписки</span></a>
+                <a href="#"><span class="nav-icon">♫</span><span>YouTube Music</span></a>
+            </nav>
+
+            <div class="divider"></div>
+
+            <section class="side-group">
+                <h2>Ви <span>›</span></h2>
+                <a href="#"><span class="nav-icon">▣</span><span>Ваш канал</span></a>
+                <a href="#"><span class="nav-icon">◷</span><span>Історія</span></a>
+                <a href="#"><span class="nav-icon">▻</span><span>Ваші відео</span></a>
+                <a href="#"><span class="nav-icon">◷</span><span>Переглянути пізніше</span></a>
+                <a href="#"><span class="nav-icon">↓</span><span>Завантаження</span></a>
+                <a href="#"><span class="nav-icon">⌄</span><span>Показати більше</span></a>
+            </section>
+
+            <div class="divider"></div>
+
+            <section class="side-group subscriptions">
+                <h2>Підписки</h2>
+                <a href="#"><span class="channel-dot dot-blue">Е</span><span>Економічна правда</span></a>
+                <a href="#"><span class="channel-dot dot-purple">Л</span><span>TheDRZJ</span></a>
+                <a href="#"><span class="channel-dot dot-green">R</span><span>ROZETKA</span></a>
+                <a href="#"><span class="channel-dot dot-orange">А</span><span>Алексей Макар...</span></a>
+                <a href="#"><span class="channel-dot dot-red">Х</span><span>Хащі</span></a>
+            </section>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-area">
+                    <label class="visually-hidden" for="search">Пошук</label>
+                    <input id="search" type="search" placeholder="Пошук">
+                    <button class="search-button" type="button" aria-label="Знайти">⌕</button>
+                    <button class="voice-button" type="button" aria-label="Голосовий пошук">🎙</button>
+                </div>
+                <div class="top-actions">
+                    <button type="button" aria-label="Створити відео">⊕</button>
+                    <button type="button" aria-label="Сповіщення">♧</button>
+                    <span class="profile">А</span>
+                </div>
+            </header>
+
+            <nav class="category-list" aria-label="Категорії відео">
+                <a class="selected" href="#">Усі</a>
+                <a href="#">Ігри</a>
+                <a href="#">Музика</a>
+                <a href="#">Пряма трансляція</a>
+                <a href="#">Новини</a>
+                <a href="#">Пригодницький бойовик</a>
+                <a href="#">Образотворчі мистецтва</a>
+                <a href="#">Мультфільми</a>
+                <a href="#">Нещодавні завантаження</a>
+                <a href="#">Ви дивилися</a>
+                <a class="next-category" href="#" aria-label="Наступні категорії">›</a>
+            </nav>
+
+            <section class="video-list" aria-label="Рекомендовані відео">
+                <article class="video-card">
+                    <div class="thumbnail thumb-finance" role="img" aria-label="Обкладинка про економіку України">
+                        <span class="thumb-label">ЕКОНОМІКА</span>
+                        <strong>БОРГИ<br>УКРАЇНИ</strong>
+                        <span class="duration">12:30</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-green">ЕП</span>
+                        <div><h2>Як збільшився борг України за час великої війни?</h2><p>Економічна правда</p><p>78 тис. переглядів · 1 місяць тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-interview" role="img" aria-label="Обкладинка інтерв'ю">
+                        <span class="thumb-label">ІНТЕРВ'Ю</span>
+                        <strong>ЩО БІСИТЬ<br>ЖУРНАЛІСТКУ?</strong>
+                        <span class="duration">32:08</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-yellow">L</span>
+                        <div><h2>Що бісить журналістку? | Марія Малевська</h2><p>LUKI</p><p>70 тис. переглядів · 4 місяці тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-history" role="img" aria-label="Обкладинка історичного відео">
+                        <span class="thumb-label">ІСТОРІЯ</span>
+                        <strong>ЩО БУЛО,<br>ТЕ Й ЇЛИ</strong>
+                        <span class="duration">26:47</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-teal">RT</span>
+                        <div><h2>Які овочі вирощували предки? | Розмова про минуле</h2><p>RTVI Розваги</p><p>276 тис. переглядів · 11 місяців тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-productivity" role="img" aria-label="Обкладинка про продуктивність">
+                        <span class="thumb-label">ПРОДУКТИВНІСТЬ</span>
+                        <strong>GET STUFF<br>DONE</strong>
+                        <span class="duration">4:46</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-pink">H</span>
+                        <div><h2>How to Get Stuff Done When You Have ADHD</h2><p>How to ADHD</p><p>1,2 млн переглядів · 7 років тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-cinema" role="img" aria-label="Обкладинка про необруталізм">
+                        <span class="thumb-label">ДИЗАЙН</span>
+                        <strong>НЕО-<br>БРУТАЛІЗМ</strong>
+                        <span class="duration">23:59</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-black">B</span>
+                        <div><h2>«Це твоя лопата, копатимеш собі яму»: знайомство з необруталізмом</h2><p>BIHUS Info</p><p>90 тис. переглядів · 1 день тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-politics" role="img" aria-label="Обкладинка пресконференції">
+                        <span class="thumb-label">НОВИНИ</span>
+                        <strong>ПОЛІТИКА<br>БЕЗ ФІЛЬТРІВ</strong>
+                        <span class="duration">2:03</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-red">П</span>
+                        <div><h2>Лесь Подерв'янський про головні події тижня</h2><p>Політика.UA</p><p>434 тис. переглядів · 5 місяців тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-art" role="img" aria-label="Обкладинка уроку малювання">
+                        <span class="thumb-label">ТВОРЧІСТЬ</span>
+                        <strong>СЕКРЕТ<br>ПОРТРЕТА</strong>
+                        <span class="duration">20:19</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-violet">A</span>
+                        <div><h2>Unveiling the Amazing Secret for Drawing the Perfect Portrait</h2><p>One pencil tutorial</p><p>1,3 млн переглядів · 3 місяці тому</p></div>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="thumbnail thumb-travel" role="img" aria-label="Обкладинка подорожі">
+                        <span class="thumb-label">ПОДОРОЖІ</span>
+                        <strong>НЕВІДОМІ<br>МІСЦЯ</strong>
+                        <span class="duration">18:42</span>
+                    </div>
+                    <div class="video-details">
+                        <span class="channel-avatar avatar-blue">М</span>
+                        <div><h2>Місця, які варто побачити хоча б раз</h2><p>Мандри Україною</p><p>56 тис. переглядів · 2 тижні тому</p></div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="shorts-section" aria-label="YouTube Shorts">
+                <h2><span class="shorts-mark">▶</span>YouTube Shorts</h2>
+                <div class="short-list">
+                    <article class="short-card"><div class="short-thumb short-one"><strong>ШВИДКО<br>І СМАЧНО</strong></div><h3>Рецепт за одну хвилину</h3><p>12 тис. переглядів</p></article>
+                    <article class="short-card"><div class="short-thumb short-two"><strong>ЦІКАВИЙ<br>ФАКТ</strong></div><h3>Ти знав про це?</h3><p>80 тис. переглядів</p></article>
+                    <article class="short-card"><div class="short-thumb short-three"><strong>ЗРОБИ<br>САМ</strong></div><h3>Маленька ідея для дому</h3><p>25 тис. переглядів</p></article>
+                    <article class="short-card"><div class="short-thumb short-four"><strong>МАНДРИ</strong></div><h3>Найгарніший краєвид дня</h3><p>41 тис. переглядів</p></article>
+                    <article class="short-card"><div class="short-thumb short-five"><strong>МАЛЮЄМО</strong></div><h3>Портрет за 30 секунд</h3><p>96 тис. переглядів</p></article>
+                    <article class="short-card"><div class="short-thumb short-six"><strong>ВАУ!</strong></div><h3>Несподіваний результат</h3><p>18 тис. переглядів</p></article>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
